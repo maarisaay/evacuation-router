@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+geopandas
+networkx
+shapely
+pydantic
+pytest
+pytest-mock

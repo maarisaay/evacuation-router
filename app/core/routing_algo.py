@@ -147,21 +147,3 @@ class RoutingService:
         # return the path nodes (for GeoJSON conversion) and metadata
         return path_nodes, metadata
 
-# przykładowy test
-if __name__ == '__main__':
-
-    start_point_input = (52.2, 21.0)
-    end_point_input = (52.3, 21.1)
-
-    try:
-        router = RoutingService()
-        path, meta = router.calculate_route(start_point_input, end_point_input)
-
-        logging.info("TEST SUCCESS: Route Found")
-        logging.info(f"Path Nodes: {path}")
-        logging.info(f"Metadata: {meta}")
-
-    except RuntimeError as e:
-        logging.critical(f"TEST FAILED: {e}")
-    except Exception as e:
-        logging.critical(f"TEST FAILED UNEXPECTEDLY: {e}")
